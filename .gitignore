@@ -5,7 +5,6 @@
 *.ilk
 
 # Output files
-output.txt
 
 # Visual Studio cache/options
 .vs/
